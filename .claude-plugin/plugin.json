@@ -1,0 +1,10 @@
+{
+  "name": "explainer",
+  "version": "1.0.0",
+  "description": "Generate beautiful, self-contained HTML explainers from any agentic coding tool. Optionally publish to explainers.fyi for an instant shareable public URL.",
+  "author": {
+    "name": "heysarver",
+    "url": "https://github.com/heysarver"
+  },
+  "keywords": ["explainer", "documentation", "html", "publishing", "agentic", "ai-coding"]
+}
